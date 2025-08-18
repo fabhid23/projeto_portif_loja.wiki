@@ -52,3 +52,7 @@ Perspectiva do Administrador:
     - Como um administrador , eu quero remover categorias de produtos para manter a organização do catálogo relevante .
 - US-013: Gerenciar Usuários (Implícito)
     - Como um administrador , eu quero gerenciar usuários e suas permissões para controlar o acesso ao sistema (baseado na existência de roles 'admin' e 'client', embora sem rotas explícitas de gerenciamento de usuários).
+
+
+***
+
