@@ -21,7 +21,24 @@ Requisitos Funcionais:
     - O frontend deve ter uma funcionalidade de login/logout.
     - O frontend deve exibir o total do carrinho de compras (embora a funcionalidade de carrinho não esteja totalmente implementada no backend, a UI já prevê isso).
     - O frontend deve exibir mensagens de boas-vindas para usuários logados.
-    User Stories:
+    
+Épico 1: Gerenciamento de Usuários e Autenticação
+- Objetivo: Permitir que usuários se autentiquem no sistema e que suas permissões sejam gerenciadas para acesso a funcionalidades específicas.
+- User Stories Relacionadas: US-001, US-006, US-007, US-013.
+
+Épico 2: Gerenciamento de Produtos
+- Objetivo: Fornecer funcionalidades completas para a administração e visualização de produtos no catálogo da loja.
+- User Stories Relacionadas: US-002, US-003, US-004, US-005, US-008, US-009, US-010.
+
+Épico 3: Gerenciamento de Categorias
+- Objetivo: Permitir a criação, organização e manutenção de categorias para classificar os produtos.
+- User Stories Relacionadas: US-011, US-012.
+
+Épico 4: Interface do Usuário (Frontend)
+- Objetivo: Desenvolver uma interface intuitiva e funcional para que os usuários possam interagir com a loja, visualizar produtos e realizar ações.
+- User Stories Relacionadas: US-001, US-002, US-003, US-004, US-005, US-006 (todas as user stories que envolvem interação direta do usuário com a interface).
+
+User Stories:
 
 Perspectiva do Cliente:
 - US-001: Login de Cliente
