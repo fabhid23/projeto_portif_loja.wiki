@@ -23,8 +23,8 @@ Requisitos Funcionais:
     - O frontend deve exibir mensagens de boas-vindas para usuários logados.
 Requisitos de Desempenho:
 
-- Tempo de Resposta: O sistema deve responder às requisições do usuário em menos de 2 segundos para 90% das operações, especialmente para carregamento de páginas e operações de login/cadastro.
-- Capacidade: O sistema deve suportar no mínimo 100 usuários simultâneos sem degradação perceptível do desempenho.
+- Tempo de Resposta: O sistema deve responder às requisições do usuário em menos de 2 segundos  para 90% das operações e nenhuma requisição deve ultrapassar 5 segundos, especialmente para carregamento de páginas e operações de login/cadastro.
+- Capacidade: O sistema deve suportar no mínimo 100 usuários simultâneos sem degradação perceptível do desempenho. Em 1 segundo tem 1 usuário e durante 298 segundos 100 usuários e em 1 segundo reduz a carga para 0
 - Escalabilidade: A arquitetura do backend deve permitir a adição de mais recursos (servidores, bancos de dados) para lidar com um aumento futuro na carga de usuários e dados.
 Requisitos de Segurança:
 
