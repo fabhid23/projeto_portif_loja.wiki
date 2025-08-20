@@ -21,6 +21,40 @@ Requisitos Funcionais:
     - O frontend deve ter uma funcionalidade de login/logout.
     - O frontend deve exibir o total do carrinho de compras (embora a funcionalidade de carrinho não esteja totalmente implementada no backend, a UI já prevê isso).
     - O frontend deve exibir mensagens de boas-vindas para usuários logados.
+Requisitos de Desempenho:
+
+- Tempo de Resposta: O sistema deve responder às requisições do usuário em menos de 2 segundos para 90% das operações, especialmente para carregamento de páginas e operações de login/cadastro.
+- Capacidade: O sistema deve suportar no mínimo 100 usuários simultâneos sem degradação perceptível do desempenho.
+- Escalabilidade: A arquitetura do backend deve permitir a adição de mais recursos (servidores, bancos de dados) para lidar com um aumento futuro na carga de usuários e dados.
+Requisitos de Segurança:
+
+- Autenticação e Autorização: O sistema deve garantir que apenas usuários autenticados e autorizados possam acessar funcionalidades restritas (ex: gerenciamento de produtos no backend).
+- Proteção de Dados: Dados sensíveis dos usuários (senhas, informações pessoais) devem ser armazenados de forma criptografada.
+- Validação de Entrada: Todas as entradas do usuário (tanto no frontend quanto no backend) devem ser validadas para prevenir ataques como injeção de SQL e Cross-Site Scripting (XSS).
+- HTTPS: Todas as comunicações entre o frontend e o backend devem ser realizadas via HTTPS para garantir a confidencialidade e integridade dos dados.
+Requisitos de Usabilidade:
+
+- Interface Intuitiva: A interface do usuário (frontend) deve ser fácil de usar e navegar, mesmo para usuários iniciantes.
+- Feedback ao Usuário: O sistema deve fornecer feedback claro e imediato sobre as ações do usuário (ex: mensagens de sucesso/erro, indicadores de carregamento).
+- Acessibilidade: O frontend deve ser projetado com princípios de acessibilidade em mente, para ser utilizável por pessoas com diferentes necessidades.
+Requisitos de Confiabilidade:
+
+- Disponibilidade: O sistema deve estar disponível 99,9% do tempo, excluindo janelas de manutenção programadas.
+- Recuperação de Falhas: Em caso de falha (ex: queda do servidor), o sistema deve ser capaz de se recuperar rapidamente e restaurar o estado anterior dos dados.
+- Tratamento de Erros: O sistema deve tratar erros de forma graciosa, exibindo mensagens informativas ao usuário e registrando os erros para depuração.
+Requisitos de Manutenibilidade:
+
+- Código Limpo e Modular: O código-fonte (frontend e backend) deve ser bem organizado, modular e seguir padrões de codificação para facilitar a manutenção e futuras modificações.
+- Documentação: A documentação técnica (APIs, arquitetura, etc.) deve ser mantida atualizada para auxiliar no entendimento e manutenção do sistema.
+- Testabilidade: O sistema deve ser projetado de forma a facilitar a escrita de testes automatizados (como já visto com Cypress para e2e).
+Requisitos de Portabilidade:
+
+- Compatibilidade de Navegador: O frontend deve ser compatível com os principais navegadores web (Chrome, Firefox, Safari, Edge).
+- Independência de Plataforma (Backend): O backend deve ser capaz de ser implantado em diferentes ambientes de servidor (ex: Linux, Docker).
+Requisitos de Compatibilidade:
+
+- Integração: Se houver necessidade futura, o sistema deve ser capaz de se integrar com outros sistemas (ex: gateways de pagamento, sistemas de estoque).
+
     
 Épico 1: Gerenciamento de Usuários e Autenticação
 - Objetivo: Permitir que usuários se autentiquem no sistema e que suas permissões sejam gerenciadas para acesso a funcionalidades específicas.
